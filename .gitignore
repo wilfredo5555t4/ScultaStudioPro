@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.*
+pieza.glb
+plano.svg
+vista4.png
